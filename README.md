@@ -11,3 +11,5 @@ A make.fun entry for "The Hundred Play Pitch Jam": a four-line game pitch for La
 The entry text was chosen from several candidates through head-to-head duels in both orders, and the winner was kept. The program writes the chosen pitch to `/output/entry.txt`.
 
 Run it with `node main.ts`.
+
+Rebuilt 2026-12-07 to attach usage rows; entry text unchanged.
